@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<title>MediaWiki:Vector.css - Underrail Wiki</title>
+
+
+<link rel="stylesheet" href="../a/237e3da4e0c33883.css">
+
+<meta name="ResourceLoaderDynamicStyles" content="">
+<link rel="stylesheet" href="../a/dbc5402cb3a4e2e8.css">
+<meta name="generator" content="MediaWiki 1.43.9">
+<meta name="robots" content="max-image-preview:standard">
+<meta name="format-detection" content="telephone=no">
+<meta name="viewport" content="width=1120">
+<link rel="search" type="application/opensearchdescription+xml" href="#unavailable-offline" title="Underrail Wiki (en)">
+<link rel="EditURI" type="application/rsd+xml" href="#unavailable-offline">
+<link rel="alternate" type="application/atom+xml" title="Underrail Wiki Atom feed" href="#unavailable-offline">
+</head>
+<body class="skin-vector-legacy mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-8 ns-subject page-MediaWiki_Vector_css rootpage-MediaWiki_Vector_css skin-vector action-view"><div style="background:#fef6e7;border-bottom:1px solid #e0cfa9;
+padding:6px 12px;font:13px sans-serif;text-align:center;color:#333">
+Unofficial static mirror of the <b>Underrail Wiki</b>, content as of 25 November 2026.
+Not affiliated with Stygian Software.
+<a href="https://www.stygiansoftware.com/wiki/">Original site</a> &middot;
+<a href="../search.html">Search this archive</a>.
+Editing, history and Special pages are unavailable.
+</div><div id="mw-page-base" class="noprint"></div>
+<div id="mw-head-base" class="noprint"></div>
+<div id="content" class="mw-body" role="main">
+	<a id="top"></a>
+	<div id="siteNotice"></div>
+	<div class="mw-indicators">
+	</div>
+	<h1 id="firstHeading" class="firstHeading mw-first-heading"><span class="mw-page-title-namespace">MediaWiki</span><span class="mw-page-title-separator">:</span><span class="mw-page-title-main">Vector.css</span></h1>
+	<div id="bodyContent" class="vector-body">
+		<div id="siteSub" class="noprint">From Underrail Wiki</div>
+		<div id="contentSub"><div id="mw-content-subtitle"></div></div>
+		<div id="contentSub2"></div>
+		
+		<div id="jump-to-nav"></div>
+		<a class="mw-jump-link" href="#mw-head">Jump to navigation</a>
+		<a class="mw-jump-link" href="#searchInput">Jump to search</a>
+		<div id="mw-content-text" class="mw-body-content"><div id="mw-clearyourcache" lang="en" dir="ltr" class="mw-content-ltr">
+<p><strong>Note:</strong> After publishing, you may have to bypass your browser's cache to see the changes.
+</p>
+<ul><li><strong>Firefox / Safari:</strong> Hold <em>Shift</em> while clicking <em>Reload</em>, or press either <em>Ctrl-F5</em> or <em>Ctrl-R</em> (<em>⌘-R</em> on a Mac)</li>
+<li><strong>Google Chrome:</strong> Press <em>Ctrl-Shift-R</em> (<em>⌘-Shift-R</em> on a Mac)</li>
+<li><strong>Edge:</strong> Hold <em>Ctrl</em> while clicking <em>Refresh</em>, or press <em>Ctrl-F5</em>.</li></ul>
+</div><pre class="mw-code mw-css" dir="ltr">/* the editbox and other inputs */
+textarea, input, button, select { color: #CCC; border: 2px solid #333; background-color: #222; }
+textarea:hover, input:hover, button:hover, select:hover { border-color: #AE5700; }
+
+/* anything outside content areas */
+body, #mw-page-base, #mw-head-base { background-color: #000;  background-image: none; }
+#footer-icons { display: none; }
+
+/* main content area */
+#content { background-color: #101010; border: 1px solid #AE5700; border-right: none; }
+#content&gt;div, h1, h2, h3, h4, h5, h6 { color: #AAA; }
+h1, h2 { border-color: #333 }
+ul { list-style-image: none; list-style-type: square; }
+
+/* main page tweaks */
+body.page-Main_Page h1.firstHeading { display: none; }
+
+/* TOC (table of contents) menu */
+#toc { background-color: #050505; border-color: #AE5700; border-radius: 2px; }
+.tocnumber { color:inherit }
+
+/* category links */
+#catlinks, #catlinks * { background: #050505; border-color:#AE5700; }
+
+/* links */
+a, a:link, .toctogglelabel { text-decoration: none; color: #E27100; }
+a:visited { color: #AE5700; }
+a:hover { text-decoration: underline; }
+a.new, .mw-body a.new { color: #890000; }
+a.external { background-image: none !important; padding-right: 0px !important; }
+a.external:visited,.mw-body a.external:visited,a.extiw:visited { color: #149; }
+
+/* vector tabs */
+.vector-menu-tabs,
+.vector-menu-tabs a,
+#mw-head .vector-menu-dropdown h3 { background-image: linear-gradient(to top, #AE5700, #000); }
+.vector-menu-tabs li { background-image: linear-gradient(to top, #AE5700 1px, #000 1px, #000); }
+.vector-menu-tabs li.selected { background-image: linear-gradient(to top, #101010 30%, #000); }
+.vector-menu-tabs li a { color: #AE5700; }
+.vector-menu-tabs li.new a { color: #890000; }
+.vector-menu-tabs li.selected a,
+.vector-menu-tabs li.selected a:visited { color: #E27100; font-weight: bold; }
+.vector-menu-tabs #ca-watch.icon a::before, .vector-menu-tabs #ca-unwatch.icon a::before { filter:invert(1); }
+.vector-menu-dropdown h3::after { filter:brightness(3); }
+.vector-menu-dropdown .vector-menu-content-list { background: #000; border-color: #AE5700; border-top: none; outline: 1px dashed #000; }
+.vector-menu-dropdown li a { color:#AE5700; }
+
+/* seach field */
+#searchInput { color: #BBB; border: 1px solid #333; background-color: #111; }
+#searchInput:focus, #simpleSearch:hover #searchInput:focus { border-color: #E27100; box-shadow: none; }
+.suggestions { filter:invert(0.93) }
+
+/* sidebar */
+#mw-panel { background-color:#000; }
+#mw-panel .portal-first h3 { display:inherit }
+#mw-panel a:link { color: #E27100 !important; }
+#mw-panel a:visited { color: #AE5700 !important; }
+.vector-menu-portal h3 { background-image: linear-gradient(to right, #000 0, #333 33%, #333 66%, #000 100%); }
+.vector-menu-portal a[rel=nofollow] { padding-right: 12px; background: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAW0lEQVQoU3WPwQ3AIAwDPQc7sVN3yoAUV3VlA32cIsyREFRV0jFOhHQ1jD4Bkk18mCEf7OLb2mkmheiBJFZ1DnGVeCb8c4i8ZOiSFmSN0ZI0wZcM0TmKv3xi4QYbTKZGTFKDyQAAAABJRU5ErkJggg==) center right no-repeat; }
+
+/* pre &amp; code elements */
+#content pre { background-color: #101010; color: #999; border-color: #AE5700; max-width: 100% !important; overflow: auto !important; }
+code { background: #050505; color: #999; border: 1px dotted #999; }
+
+/* mediawiki table classes */
+table.diff { background: #101010; }
+td.diff-addedline, td.diff-deletedline, td.diff-context, td.diff-empty, td.diff-otitle, td.diff-ntitle { background: #101010; }
+table.listfiles th { background: #101010; }
+table.listfiles td, table.listfiles tr { background: #050505; }
+table.mw_metadata th { background-color: #0C0C0C; }
+table.mw_metadata td { background-color: #101010; }
+table.jquery-tablesorter th.headerSort { background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABUAAAAJCAYAAADdA2d2AAAANklEQVR42mNgIBIkJCT8J1YtI6kGLliwgJFiQ7G5kJDBjOR6mRgXUxXQxKX0D1NyY5+BFukUAB63HEXhyFizAAAAAElFTkSuQmCC); }
+table.jquery-tablesorter th.headerSortUp { background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABUAAAAECAIAAADu/+P/AAAABnRSTlMAAAAAAABupgeRAAAAG0lEQVR42mNgwAYSsAEGkgBFmtGMYCAbENQMANGlEgGd9yzeAAAAAElFTkSuQmCC); }
+table.jquery-tablesorter th.headerSortDown { background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABUAAAAECAYAAABhnXSoAAAAJklEQVQoU2NgIAEkJCT8J0E5YaUgA2GYsGoiVCAbSBWDsRlIyGAA6fAh8fhNPDYAAAAASUVORK5CYII=); }
+.mw-datatable th { background-color: #0C0C0C; border: 1px #7F3F00 solid; }
+.mw-datatable td { background-color: inherit; border: 1px #7F3F00 solid; }
+.mw-datatable tr:hover td { background-color: #060606; }
+
+/* thumbnailed images and galleries */
+html .thumbimage { background-color: transparent; }
+img.thumbimage { border-color: #000 }
+div.thumbinner { background-color: #101010; border: 1px solid #AE5700; }
+li.gallerybox { border-color: transparent; }
+li.gallerybox div.thumb { background-color: #101010; border-color: #AE5700; }
+
+/* wikieditor */
+.wikiEditor-ui-toolbar,
+.wikiEditor-ui-toolbar .group .tool-select .options { background-color:#111 }
+.wikiEditor-ui-toolbar .tabs span.tab a.current,
+.wikiEditor-ui-toolbar .tabs span.tab a.current:visited,
+.wikiEditor-ui-toolbar .group .label,
+.wikiEditor-ui-toolbar .group .tool-select .label,
+.wikiEditor-ui-toolbar .group .tool-select .options .option,
+.wikiEditor-ui-toolbar .page-table td { color:inherit; }
+.wikiEditor-ui-toolbar .tabs span.tab a { color: #AE5700; }
+.wikiEditor-ui-toolbar .booklet &gt; .index &gt; div { color: #AE5700 }
+.wikiEditor-ui-toolbar .page-characters div span { color: #AAA; border-color: #333; }
+.wikiEditor-ui-toolbar .page-characters div span:hover { background-color: #222; border-color: #666; color: #FFF; }
+.wikiEditor-ui-toolbar .booklet &gt; .index &gt; :hover { background-color: #222 }
+.wikiEditor-ui-toolbar .booklet &gt; .index &gt; .current { background-color:#AE5700; color:#000 }
+.editOptions { background-color:inherit; color:inherit; }
+.ui-dialog { filter:invert(0.93); box-shadow:0 0 3px 1px #FFF; border:1px solid #51a8ff; }
+body .ui-button { box-shadow:none; }
+
+/* edit preview note */
+#mw-previewheader { color:#006400; border-color:#242; }
+.previewnote { color:#006400; border:1px dotted #006400; padding:0px 10px 10px; background:#001600; }
+.previewnote .warningbox { background:#242; color:#8C8; border:1px dashed #8C8; }
+
+/* Special page fixes */
+fieldset { border-color: #AE5700; }
+fieldset legend, fieldset table, fieldset table * { background: transparent !important; }
+ul#pagehistory li { background: #101010; border:1px solid #333; }
+ul#pagehistory li.selected { background: #050505; border:1px dotted #AE5700; }
+ul#filetoc { background: #050505; border-color: #AE5700; }
+div#userlogin, div#userlogin table, div#userloginForm, div#userloginForm table { background-color: #101010; border-color: #AE5700 }
+div#mw-js-message { background: #050505; }
+.mw-search-formheader { background: #050505; border-color: #AE5700; }
+fieldset#mw-searchoptions { background: #101010; border-color: #AE5700 !important; }
+#preferences { background: #101010; border-color: #AE5700; }
+div.captcha { background:#111 !important; border:1px solid #AE5700 !important; }
+li.not-patrolled { background-color:#210; }
+.warningbox, .errorbox { background-color: #150000; border-color: #900; }
+.messagebox, .errorbox, .warningbox, .successbox { color:inherit; }
+.diff-context { border-color: #333; color: inherit; }
+.diff-deletedline { border-color: #933; }
+.diff-deletedline .diffchange { background: #411; }
+.diff-addedline { border-color: #373; }
+.diff-addedline .diffchange { background: #141; }
+#pagehistory li.selected { color: inherit; }
+.mw-search-profile-tabs { background-color:inherit; border-color:#333; }
+.search-types .current a { color:inherit; }
+.mw-body-content .mw-number-text h3 { color: #AAA; }
+#mw-indicator-mw-helplink a { background-image: none; }
+
+/* OOUI widgets for Special:CreateAccount and Special:UserLogin */
+.mw-ui-input { background-color: inherit; color: inherit; box-shadow: inset 0 0 0 1px #333; }
+.mw-ui-input:hover,
+.mw-ui-input:focus { border-color:#AE5700; box-shadow:inherit; }
+.mw-ui-button.mw-ui-progressive { background-color: #AE5700; color: #222; border: 1px solid #AE5700; }
+.mw-ui-button.mw-ui-progressive:hover { background-color: #E17100; color: #000; border: 1px solid #E17100; }
+#mw-createaccount-join { background-color: #050505; color: #AE5700; border: 1px solid #333; }
+#mw-createaccount-join:hover { background-color: #000; color: #E17100; border: 1px solid #AE5700; }
+#mw-createaccount-join::after { content:""; pointer-events:none; position:absolute; bottom:40px; left:240px; width:100px; height:100px; animation:pulse 2s ease-out infinite; background:url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGQAAABkAQMAAABKLAcXAAAABlBMVEUAAAAVFRXl4tqrAAAAAXRSTlMAQObYZgAAAZdJREFUaN7F1DFOwzAUBmBbGcJCwwkI3KAnqCtxAA7Awg0oUxkqbKkH6MLA1ivACeqNsYgDgCVWJCymDCGPZzuxn4u6IdGpX+TY7/0vCWP/8ztVVDfPVKKlkh1BCaCTCgCbxAGafcL7yKYVANlU7AroJmdAjusytctUTAEfS1BJ95yuPKJa4IV03kkmVylNpspU5itpMKzKJKKU72noR9N4uXHxDilxvMyTvlz3NuagsMwkjTJRBgvTURaPi0XnkpbJ1ALYkgQvm4pItBUZmGhrMkw3IRNV55L0Aak2QPJzGv6P3RPRTXrN/J7fD4Nwk/hkzZVXfzy8QxKHz0yQaftLvG+JwxvuyS6CiqdXiZ0f9tq+SFxW9Frf+UIWYeDrx5Xr7ja0IzY+2kmvzkcbNJIoXHkctOggSTaSCBoBAvOrQrQzAbXxg/LjEp1TiOLa4lDwvo1/V6fmqilRIqRtzr1kmMRlbUusrAma1tpJz4IEQ3E1Dmqd4qthWUmeb0V1wKjYrkaZJtnXRer9EtnKeaZpJqX+8vv3AzvqD99X9IsGAAAAAElFTkSuQmCC); }
+
+/* OOUI widgets for Special:RecentChanges */
+.mw-rcfilters-ui-changesListWrapperWidget .mw-changeslist-legend, .mw-changeslist-legend { background-color: transparent; border: 1px solid #333; }
+.mw-rcfilters-ui-filterMenuHeaderWidget-header,
+.mw-rcfilters-ui-itemMenuOptionWidget.oo-ui-optionWidget-selected,
+.mw-rcfilters-ui-filterMenuOptionWidget.oo-ui-flaggedElement-muted:not(.oo-ui-optionWidget-selected),
+.mw-rcfilters-ui-menuSelectWidget-footer,
+.oo-ui-tagMultiselectWidget.oo-ui-widget-enabled,
+.oo-ui-tagMultiselectWidget.oo-ui-widget-enabled.oo-ui-tagMultiselectWidget-outlined,
+.mw-rcfilters-ui-filterTagMultiselectWidget.oo-ui-widget-enabled .oo-ui-tagMultiselectWidget-handle { background-color: inherit; }
+.oo-ui-menuSelectWidget { background-color: #111; }
+.mw-rcfilters-ui-filterMenuSectionOptionWidget { background-color:#222; }
+.mw-rcfilters-ui-itemMenuOptionWidget:hover { background-color:#000; }
+.mw-rcfilters-ui-filterTagMultiselectWidget-wrapper-content-title,
+.mw-rcfilters-ui-filterTagMultiselectWidget-wrapper-content-savedQueryTitle,
+.mw-rcfilters-ui-filterMenuHeaderWidget-title,
+.mw-rcfilters-ui-filterMenuSectionOptionWidget-header-title.oo-ui-labelElement-label,
+.mw-rcfilters-ui-itemMenuOptionWidget-label-title,
+.mw-rcfilters-ui-itemMenuOptionWidget-label-desc,
+.mw-rcfilters-ui-viewSwitchWidget label.oo-ui-labelWidget,
+.oo-ui-buttonElement-frameless.oo-ui-widget-enabled &gt; .oo-ui-buttonElement-button { color:#AAA; }
+.oo-ui-buttonElement-frameless.oo-ui-widget-enabled &gt; .oo-ui-buttonElement-button:hover { color:#AE5700; }
+.oo-ui-tagMultiselectWidget.oo-ui-widget-enabled.oo-ui-tagMultiselectWidget-outlined .mw-rcfilters-ui-tagItemWidget-selected.oo-ui-tagItemWidget.oo-ui-widget-enabled,
+.oo-ui-tagMultiselectWidget.oo-ui-widget-enabled.oo-ui-tagMultiselectWidget-outlined .oo-ui-tagItemWidget.oo-ui-widget-enabled { background-color: inherit; color: #AE5700 }
+.oo-ui-textInputWidget.oo-ui-widget-enabled .oo-ui-inputWidget-input:focus { outline: 0; border-color: #AE5700; box-shadow: inset 0 0 0 1px #AE5700; }
+.oo-ui-textInputWidget.oo-ui-widget-enabled:hover .oo-ui-inputWidget-input:focus { border-color: #AE5700; }
+.oo-ui-popupWidget-popup { background-color: #111; border: 1px solid #a2a9b1; color:#AAA; }
+.oo-ui-buttonElement-framed.oo-ui-widget-enabled.oo-ui-buttonElement-active &gt; .oo-ui-buttonElement-button { color: #111; background-color: #AE5700; border-color: #AE5700; }
+.oo-ui-buttonElement-frameless.oo-ui-widget-enabled.oo-ui-flaggedElement-progressive &gt; .oo-ui-buttonElement-button { color: #AE5700; }
+.oo-ui-buttonElement-frameless.oo-ui-widget-enabled.oo-ui-flaggedElement-progressive &gt; .oo-ui-buttonElement-button:hover,
+.oo-ui-buttonElement-frameless.oo-ui-widget-enabled.oo-ui-flaggedElement-progressive &gt; .oo-ui-buttonElement-button:active,
+.oo-ui-buttonElement-frameless.oo-ui-widget-enabled.oo-ui-flaggedElement-progressive &gt; .oo-ui-buttonElement-button:active:focus,
+.oo-ui-buttonElement-frameless.oo-ui-widget-enabled.oo-ui-flaggedElement-progressive.oo-ui-buttonElement-pressed &gt; .oo-ui-buttonElement-button { color: #7F3F00; }
+.mw-rcfilters-ui-filterTagMultiselectWidget.oo-ui-widget-enabled .oo-ui-tagMultiselectWidget-handle,
+.mw-rcfilters-ui-filterTagMultiselectWidget-views-select-widget.oo-ui-widget,
+.oo-ui-textInputWidget .oo-ui-inputWidget-input { border: 1px solid #333; }
+.oo-ui-menuSelectWidget { border: 1px solid #ae5700; }
+.mw-rcfilters-ui-filterMenuHeaderWidget-header { border-bottom: 1px solid #333; }
+.mw-rcfilters-ui-itemMenuOptionWidget:not(:last-child):not(.mw-rcfilters-ui-itemMenuOptionWidget-identifier-talk) { border-bottom: 1px solid #333; }
+.mw-rcfilters-ui-menuSelectWidget-footer { border-top: 1px solid #333; }
+.oo-ui-tagItemWidget { border: 1px solid #666; }
+.mw-rcfilters-ui-tagItemWidget.oo-ui-flaggedElement-muted.oo-ui-tagItemWidget.oo-ui-widget-enabled { border-color: #333; }
+
+/* OOUI widgets for Special:Preferences and other */
+.oo-ui-menuLayout-menu { filter:invert(0.93); }
+.mw-prefs-tabs-wrapper.oo-ui-panelLayout-framed, .mw-prefs-buttons { border-color: #AE5700; }
+.mw-prefs-buttons { background:inherit; }
+.oo-ui-textInputWidget.oo-ui-widget-enabled:hover .oo-ui-inputWidget-input,
+.oo-ui-dropdownWidget.oo-ui-widget-enabled .oo-ui-dropdownWidget-handle:hover,
+.oo-ui-dropdownInputWidget.oo-ui-widget-enabled:hover { background-color: inherit; color:inherit; border-color:#AE5700; }
+.oo-ui-dropdownInputWidget.oo-ui-widget-enabled { background-color: inherit; }
+.oo-ui-dropdownWidget.oo-ui-widget-enabled .oo-ui-dropdownWidget-handle,
+.oo-ui-textInputWidget .oo-ui-inputWidget-input { background-color: inherit; color: inherit; }
+.oo-ui-buttonElement-framed.oo-ui-widget-enabled &gt; .oo-ui-buttonElement-button:hover,
+.mw-ui-button:hover { background-color: inherit; color: #AE5700; border-color: #AE5700; }
+.oo-ui-buttonElement-framed.oo-ui-widget-enabled &gt; .oo-ui-buttonElement-button,
+.mw-ui-button { background-color: inherit; color: #AAA; border-color: #444; }
+.oo-ui-buttonElement-framed.oo-ui-widget-enabled.oo-ui-flaggedElement-destructive &gt; .oo-ui-buttonElement-button:hover { background-color: #000; }
+.oo-ui-buttonElement-framed.oo-ui-widget-enabled.oo-ui-flaggedElement-primary.oo-ui-flaggedElement-progressive &gt; .oo-ui-buttonElement-button { color: #111; background-color: #AE5700; border-color: #AE5700;  }
+.oo-ui-buttonElement-framed.oo-ui-widget-enabled.oo-ui-flaggedElement-primary.oo-ui-flaggedElement-progressive &gt; .oo-ui-buttonElement-button:hover { color:#000; background-color: #7F3F00; border-color: #7F3F00; }
+.mw-widget-dateInputWidget-handle { background: inherit; color:inherit; }
+.mw-widget-calendarWidget { filter:invert(0.93); }
+.oo-ui-dropdownWidget.oo-ui-widget-enabled.oo-ui-dropdownWidget-open .oo-ui-dropdownWidget-handle { background-color: inherit; }
+.oo-ui-menuOptionWidget.oo-ui-widget-enabled.oo-ui-optionWidget { color: #AAA; }
+.oo-ui-menuOptionWidget.oo-ui-optionWidget-selected { background-color: #AE5700; }
+.oo-ui-menuOptionWidget.oo-ui-optionWidget-highlighted { background-color: #000; }
+.oo-ui-menuOptionWidget.oo-ui-optionWidget-selected.oo-ui-menuOptionWidget.oo-ui-optionWidget-highlighted { background-color: #000; color:#AAA; }
+[class^="oo-ui-icon"], [class^="oo-ui-indicator"], .oo-ui-icon-collapse, .oo-ui-icon-expand { filter:invert(1) }
+.mw-ui-checkbox label::before, .oo-ui-checkboxInputWidget, .oo-ui-radioInputWidget { filter:invert(1) hue-rotate(-15deg) brightness(0.8) contrast(1.3) }
+.mw-rcfilters-ui-filterItemHighlightButton-circle-color-c1,
+.mw-rcfilters-ui-filterItemHighlightButton-circle-color-c2,
+.mw-rcfilters-ui-filterItemHighlightButton-circle-color-c3,
+.mw-rcfilters-ui-filterItemHighlightButton-circle-color-c4,
+.mw-rcfilters-ui-filterItemHighlightButton-circle-color-c5 { filter:invert(0); }
+.mw-rcfilters-highlighted tr, .mw-rcfilters-highlighted td { background-color:transparent !important; }
+</pre>
+
+<!-- 
+NewPP limit report
+Cached time: 20261206073454
+Cache expiry: 86400
+Reduced expiry: false
+Complications: [no‐toc]
+CPU time usage: 0.000 seconds
+Real time usage: 0.008 seconds
+Preprocessor visited node count: 1/1000000
+Post‐expand include size: 0/2097152 bytes
+Template argument size: 0/2097152 bytes
+Highest expansion depth: 1/100
+Expensive parser function count: 0/100
+Unstrip recursion depth: 0/20
+Unstrip post‐expand size: 0/5000000 bytes
+-->
+<!--
+Transclusion expansion time report (%,ms,calls,template)
+100.00%    0.000      1 -total
+-->
+
+<div class="printfooter" data-nosnippet="">Retrieved from "<a dir="ltr" href="MediaWiki-Vector.css.html">https://www.stygiansoftware.com/wiki/index.php?title=MediaWiki:Vector.css</a>"</div></div>
+		<div id="catlinks" class="catlinks catlinks-allhidden" data-mw="interface"></div>
+	</div>
+</div>
+
+<div id="mw-navigation">
+	<h2>Navigation menu</h2>
+	<div id="mw-head">
+		
+<nav id="p-personal" class="mw-portlet mw-portlet-personal vector-user-menu-legacy vector-menu" aria-labelledby="p-personal-label"  >
+	<h3
+		id="p-personal-label"
+		
+		class="vector-menu-heading "
+	>
+		<span class="vector-menu-heading-label">Personal tools</span>
+	</h3>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="pt-login" class="mw-list-item"><a href="#unavailable-offline" title="You are encouraged to log in; however, it is not mandatory [o]" accesskey="o"><span>Log in</span></a></li>
+		</ul>
+		
+	</div>
+</nav>
+
+		<div id="left-navigation">
+			
+<nav id="p-namespaces" class="mw-portlet mw-portlet-namespaces vector-menu-tabs vector-menu-tabs-legacy vector-menu" aria-labelledby="p-namespaces-label"  >
+	<h3
+		id="p-namespaces-label"
+		
+		class="vector-menu-heading "
+	>
+		<span class="vector-menu-heading-label">Namespaces</span>
+	</h3>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="ca-nstab-mediawiki" class="selected mw-list-item"><a href="MediaWiki-Vector.css.html" title="View the system message [c]" accesskey="c"><span>Message</span></a></li><li id="ca-talk" class="new mw-list-item"><a href="#unavailable-offline" rel="discussion" class="new" title="Discussion about the content page (page does not exist) [t]" accesskey="t"><span>Discussion</span></a></li>
+		</ul>
+		
+	</div>
+</nav>
+
+			
+<nav id="p-variants" class="mw-portlet mw-portlet-variants emptyPortlet vector-menu-dropdown vector-menu" aria-labelledby="p-variants-label"  >
+	<input type="checkbox"
+		id="p-variants-checkbox"
+		role="button"
+		aria-haspopup="true"
+		data-event-name="ui.dropdown-p-variants"
+		class="vector-menu-checkbox"
+		aria-labelledby="p-variants-label"
+	>
+	<label
+		id="p-variants-label"
+		
+		class="vector-menu-heading "
+	>
+		<span class="vector-menu-heading-label">English</span>
+	</label>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			
+		</ul>
+		
+	</div>
+</nav>
+
+		</div>
+		<div id="right-navigation">
+			
+<nav id="p-views" class="mw-portlet mw-portlet-views vector-menu-tabs vector-menu-tabs-legacy vector-menu" aria-labelledby="p-views-label"  >
+	<h3
+		id="p-views-label"
+		
+		class="vector-menu-heading "
+	>
+		<span class="vector-menu-heading-label">Views</span>
+	</h3>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="ca-view" class="selected mw-list-item"><a href="MediaWiki-Vector.css.html"><span>Read</span></a></li><li id="ca-viewsource" class="mw-list-item"><a href="#unavailable-offline" title="This page is protected.&#10;You can view its source [e]" accesskey="e"><span>View source</span></a></li><li id="ca-history" class="mw-list-item"><a href="#unavailable-offline" title="Past revisions of this page [h]" accesskey="h"><span>View history</span></a></li>
+		</ul>
+		
+	</div>
+</nav>
+
+			
+<nav id="p-cactions" class="mw-portlet mw-portlet-cactions emptyPortlet vector-menu-dropdown vector-menu" aria-labelledby="p-cactions-label"  title="More options" >
+	<input type="checkbox"
+		id="p-cactions-checkbox"
+		role="button"
+		aria-haspopup="true"
+		data-event-name="ui.dropdown-p-cactions"
+		class="vector-menu-checkbox"
+		aria-labelledby="p-cactions-label"
+	>
+	<label
+		id="p-cactions-label"
+		
+		class="vector-menu-heading "
+	>
+		<span class="vector-menu-heading-label">More</span>
+	</label>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			
+		</ul>
+		
+	</div>
+</nav>
+
+			
+<div id="p-search" role="search" class="vector-search-box-vue  vector-search-box-show-thumbnail vector-search-box-auto-expand-width vector-search-box">
+	<h3 >Search</h3>
+	<form action="../search.html" method="get"><input type="search" name="q" placeholder="Search archive"></form>
+</div>
+
+		</div>
+	</div>
+	
+<div id="mw-panel" class="vector-legacy-sidebar">
+	<div id="p-logo" role="banner">
+		<a class="mw-wiki-logo" href="../index.html"
+			title="Visit the main page"></a>
+	</div>
+	
+<nav id="p-The_world" class="mw-portlet mw-portlet-The_world vector-menu-portal portal vector-menu" aria-labelledby="p-The_world-label"  >
+	<h3
+		id="p-The_world-label"
+		
+		class="vector-menu-heading "
+	>
+		<span class="vector-menu-heading-label">The world</span>
+	</h3>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="n-Locations" class="mw-list-item"><a href="Locations.html"><span>Locations</span></a></li><li id="n-Items" class="mw-list-item"><a href="Items.html"><span>Items</span></a></li><li id="n-Quests" class="mw-list-item"><a href="Quests.html"><span>Quests</span></a></li><li id="n-Factions" class="mw-list-item"><a href="Factions.html"><span>Factions</span></a></li><li id="n-Characters" class="mw-list-item"><a href="Characters.html"><span>Characters</span></a></li><li id="n-Creatures" class="mw-list-item"><a href="Creatures.html"><span>Creatures</span></a></li>
+		</ul>
+		
+	</div>
+</nav>
+
+	
+<nav id="p-Game_mechanics" class="mw-portlet mw-portlet-Game_mechanics vector-menu-portal portal vector-menu" aria-labelledby="p-Game_mechanics-label"  >
+	<h3
+		id="p-Game_mechanics-label"
+		
+		class="vector-menu-heading "
+	>
+		<span class="vector-menu-heading-label">Game mechanics</span>
+	</h3>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="n-Base-Abilities" class="mw-list-item"><a href="Base_Abilities.html"><span>Base Abilities</span></a></li><li id="n-Skills" class="mw-list-item"><a href="Skills.html"><span>Skills</span></a></li><li id="n-Feats" class="mw-list-item"><a href="Feats.html"><span>Feats</span></a></li><li id="n-Combat-Stats" class="mw-list-item"><a href="Combat_Stats.html"><span>Combat Stats</span></a></li><li id="n-Status-effects" class="mw-list-item"><a href="Status_effects.html"><span>Status effects</span></a></li><li id="n-Abilities" class="mw-list-item"><a href="Abilities.html"><span>Abilities</span></a></li><li id="n-Psionic-abilities" class="mw-list-item"><a href="Psi_abilities.html"><span>Psionic abilities</span></a></li>
+		</ul>
+		
+	</div>
+</nav>
+
+<nav id="p-Miscellanous" class="mw-portlet mw-portlet-Miscellanous vector-menu-portal portal vector-menu" aria-labelledby="p-Miscellanous-label"  >
+	<h3
+		id="p-Miscellanous-label"
+		
+		class="vector-menu-heading "
+	>
+		<span class="vector-menu-heading-label">Miscellanous</span>
+	</h3>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="n-Character-creation" class="mw-list-item"><a href="Character_creation.html"><span>Character creation</span></a></li><li id="n-Interface-help" class="mw-list-item"><a href="User_Interface.html"><span>Interface help</span></a></li><li id="n-Controls" class="mw-list-item"><a href="Controls.html"><span>Controls</span></a></li><li id="n-Version-history" class="mw-list-item"><a href="Version_history.html"><span>Version history</span></a></li><li id="n-Character-builder" class="mw-list-item"><a href="https://cannedbean29.github.io/UnderrailBuilderRemake/" rel="nofollow"><span>Character builder</span></a></li>
+		</ul>
+		
+	</div>
+</nav>
+
+<nav id="p-Community" class="mw-portlet mw-portlet-Community vector-menu-portal portal vector-menu" aria-labelledby="p-Community-label"  >
+	<h3
+		id="p-Community-label"
+		
+		class="vector-menu-heading "
+	>
+		<span class="vector-menu-heading-label">Community</span>
+	</h3>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="n-recentchanges" class="mw-list-item"><a href="#unavailable-offline" title="A list of recent changes in the wiki [r]" accesskey="r"><span>Recent changes</span></a></li><li id="n-portal" class="mw-list-item"><a href="Underrail_Wiki-Community_portal.html" title="About the project, what you can do, where to find things"><span>Community portal</span></a></li><li id="n-Official-forums" class="mw-list-item"><a href="http://underrail.com/forums/" rel="nofollow"><span>Official forums</span></a></li><li id="n-RPG-Codex-forum" class="mw-list-item"><a href="http://www.rpgcodex.net/forums/index.php?forums/underrail.109/" rel="nofollow"><span>RPG Codex forum</span></a></li><li id="n-Steam-discussions" class="mw-list-item"><a href="http://steamcommunity.com/app/250520/discussions/" rel="nofollow"><span>Steam discussions</span></a></li>
+		</ul>
+		
+	</div>
+</nav>
+
+<nav id="p-tb" class="mw-portlet mw-portlet-tb vector-menu-portal portal vector-menu" aria-labelledby="p-tb-label"  >
+	<h3
+		id="p-tb-label"
+		
+		class="vector-menu-heading "
+	>
+		<span class="vector-menu-heading-label">Tools</span>
+	</h3>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="t-whatlinkshere" class="mw-list-item"><a href="#unavailable-offline" title="A list of all wiki pages that link here [j]" accesskey="j"><span>What links here</span></a></li><li id="t-recentchangeslinked" class="mw-list-item"><a href="#unavailable-offline" rel="nofollow" title="Recent changes in pages linked from this page [k]" accesskey="k"><span>Related changes</span></a></li><li id="t-specialpages" class="mw-list-item"><a href="#unavailable-offline" title="A list of all special pages [q]" accesskey="q"><span>Special pages</span></a></li><li id="t-print" class="mw-list-item"><a href="javascript:print();" rel="alternate" title="Printable version of this page [p]" accesskey="p"><span>Printable version</span></a></li><li id="t-permalink" class="mw-list-item"><a href="MediaWiki-Vector.css.html" title="Permanent link to this revision of this page"><span>Permanent link</span></a></li><li id="t-info" class="mw-list-item"><a href="#unavailable-offline" title="More information about this page"><span>Page information</span></a></li>
+		</ul>
+		
+	</div>
+</nav>
+
+	
+</div>
+
+</div>
+
+<footer id="footer" class="mw-footer" >
+	<ul id="footer-info">
+	<li id="footer-info-lastmod"> This page was last edited on 19 October 2020, at 03:45.</li>
+</ul>
+
+	<ul id="footer-places">
+</ul>
+
+	<ul id="footer-icons" class="noprint">
+	<li id="footer-poweredbyico"><a href="https://www.mediawiki.org/" class="cdx-button cdx-button--fake-button cdx-button--size-large cdx-button--fake-button--enabled"><img src="../a/resources/assets/poweredby_mediawiki.svg" alt="Powered by MediaWiki" width="88" height="31" loading="lazy"></a></li>
+</ul>
+
+</footer>
+
+
+</body>
+</html>

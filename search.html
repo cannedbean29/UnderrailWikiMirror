@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Search - Underrail Wiki archive</title>
+<style>
+ body{font:15px/1.5 sans-serif;margin:0;background:#fff;color:#202122}
+ header{background:#f8f9fa;border-bottom:1px solid #a2a9b1;padding:12px 16px}
+ h1{font-size:20px;margin:0 0 8px}
+ #q{width:100%;max-width:520px;padding:8px;font-size:16px;
+    border:1px solid #a2a9b1;border-radius:2px}
+ main{padding:12px 16px;max-width:900px}
+ .r{padding:8px 0;border-bottom:1px solid #eaecf0}
+ .r a{color:#3366cc;text-decoration:none;font-size:16px}
+ .r a:hover{text-decoration:underline}
+ .s{color:#54595d;font-size:13px}
+ #n{color:#54595d;margin:8px 0}
+</style></head><body>
+<header>
+ <h1><a href="index.html" style="color:#3366cc;text-decoration:none">Underrail Wiki</a> archive search</h1>
+ <input id="q" type="search" placeholder="Type to search 16,000+ pages" autofocus>
+</header>
+<main><p id="n">Loading index...</p><div id="out"></div></main>
+<script>
+var ROWS=[], READY=false;
+fetch('search-index.json').then(function(r){return r.json();}).then(function(d){
+  ROWS=d.rows; READY=true;
+  document.getElementById('n').textContent=d.n.toLocaleString()+' pages indexed.';
+  run();
+});
+function esc(s){return s.replace(/[&<>"]/g,function(c){
+  return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+function run(){
+  var q=document.getElementById('q').value.trim().toLowerCase();
+  var out=document.getElementById('out'), n=document.getElementById('n');
+  if(!READY) return;
+  if(q.length<2){out.innerHTML='';n.textContent=ROWS.length.toLocaleString()+
+    ' pages indexed. Type at least two characters.';return;}
+  var hits=[];
+  for(var i=0;i<ROWS.length;i++){
+    var t=ROWS[i][0].toLowerCase(), s=ROWS[i][2].toLowerCase(), sc=0;
+    if(t===q) sc=100; else if(t.indexOf(q)===0) sc=50;
+    else if(t.indexOf(q)>-1) sc=25; else if(s.indexOf(q)>-1) sc=5;
+    if(sc) hits.push([sc,i]);
+  }
+  hits.sort(function(a,b){return b[0]-a[0]||ROWS[a[1]][0].length-ROWS[b[1]][0].length;});
+  n.textContent=hits.length.toLocaleString()+' match'+(hits.length===1?'':'es');
+  var h=[], lim=Math.min(hits.length,200);
+  for(var k=0;k<lim;k++){var r=ROWS[hits[k][1]];
+    h.push('<div class="r"><a href="p/'+encodeURIComponent(r[1])+
+      '.html">'+esc(r[0])+'</a><div class="s">'+esc(r[2].slice(0,160))+'</div></div>');}
+  if(hits.length>lim) h.push('<p class="s">Showing first '+lim+' of '+
+    hits.length.toLocaleString()+'.</p>');
+  out.innerHTML=h.join('');
+}
+document.getElementById('q').addEventListener('input',run);
+var m=location.search.match(/[?&]q=([^&]*)/);
+if(m){document.getElementById('q').value=decodeURIComponent(m[1].replace(/\+/g,' '));}
+</script></body></html>
